@@ -1,0 +1,20 @@
+{
+  "name": "cybervisor-local",
+  "interface": {
+    "displayName": "CyberVisor Local"
+  },
+  "plugins": [
+    {
+      "name": "cybervisor",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
