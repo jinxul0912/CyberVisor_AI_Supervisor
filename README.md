@@ -122,6 +122,6 @@ python3 scripts/install_skills.py doubao
 
 对话和交付物默认跟随你的语言，也可指定英文译本。综述采用英文 ACS 数字上标引文格式。可提供自己的版式，或使用随插件分发的 [Word 正文模板](skills/research-investigation/assets/tutorial-review-template.docx) 和 [PowerPoint 图稿模板](skills/research-investigation/assets/tutorial-review-figure-template.pptx)。
 
-CyberVisor 的原创内容采用 [CC BY-NC 4.0 许可](LICENSE)。第三方材料沿用各自的许可。
-
 ## 如果你在使用 CyberVisor 时有了新想法，或觉得哪里还可以做得更好，欢迎分享。我们一起把它打磨得更好。
+
+CyberVisor 的原创内容采用 [CC BY-NC 4.0 许可](LICENSE)。第三方材料沿用各自的许可。

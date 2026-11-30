@@ -125,8 +125,6 @@ Search results include the terms, sources, selection criteria and coverage gaps.
 
 Conversation and deliverables follow your language by default. You can request an English translation. Reviews use English ACS numbered references with superscript citations. Supply your own layout or use the bundled [Word manuscript template](skills/research-investigation/assets/tutorial-review-template.docx) and [PowerPoint figure template](skills/research-investigation/assets/tutorial-review-figure-template.pptx).
 
-## Licensing
+## If using CyberVisor sparks an idea, or something could work better for you, I’d love to hear about it. Let’s keep improving it together.
 
 Original CyberVisor content is licensed under [CC BY-NC 4.0](LICENSE). Third-party materials retain their own licenses.
-
-**If using CyberVisor sparks an idea, or something could work better for you, I’d love to hear about it. Let’s keep improving it together.**
